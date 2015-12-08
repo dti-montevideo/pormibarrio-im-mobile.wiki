@@ -17,6 +17,12 @@ o
 
 
 **LOGIN**
+
 Si las credenciales no están guardadas en el teléfono, va al formulario de login
+
+
+**Vista de un reporte existente**
+
+Por ahora, para ver los detalles de un reporte existente, lo reenviamos a la web
 
 
